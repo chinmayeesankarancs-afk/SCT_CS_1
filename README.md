@@ -27,26 +27,13 @@ Designed to make the concept more approachable, CryptEnigma brings together encr
 - Original message recovery.
 
 ### 3. Interactive Cipher Wheel
-- Visual alphabet representation.
-- Interactive letter shifting.
 - Encryption and decryption visualisation.
-
-### 4. Become a Speculatore – Hidden Game
-An additional interactive experience inspired by Ancient Roman intelligence agents.
-
-- Hidden game mode.
-- Three difficulty levels.
-- Mission-based challenges.
-- Interactive cipher wheel integration.
-- Hint and feedback system.
-- Progressive code-breaking experience.
 
 ## 🎯 Project Highlights
 
 - Combines classical cryptography with interactive learning.
 - Includes an additional game-based experience.
 - Explores both encryption and code-breaking.
-- Features an Ancient Roman-inspired visual theme.
 
 ## 🛠️ Technologies Used
 
